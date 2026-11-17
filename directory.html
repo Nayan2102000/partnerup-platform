@@ -9,12 +9,12 @@
 <body>
 
     <div class="app-container">
-        <!-- Sidebar Navigation -->
+        <!-- Left Sidebar Navigation -->
         <aside class="sidebar">
             <div>
                 <div class="brand">
                     <span class="brand-icon">🤝</span>
-                    <h2 class="brand-title">Partner<span>Up</span></h2>
+                    <h2 class="brand-title">Partner Up</h2>
                 </div>
                 
                 <nav class="nav-links">
@@ -30,21 +30,126 @@
             </nav>
         </aside>
 
-        <!-- Main Directory Content Area -->
-        <main class="main-content">
-            <header class="page-header">
-                <h1>Partner Directory</h1>
-                <p>Find local businesses to collaborate with under SDG 17 partnerships.</p>
-            </header>
+        <!-- Main Directory & Detail Workspace -->
+        <div class="directory-workspace">
+            
+            <!-- Middle Column: Partner Directory List -->
+            <section class="panel-card">
+                <header class="page-header">
+                    <h1>Partner Directory</h1>
+                    <p>Find local businesses to collaborate with.</p>
+                </header>
 
-            <section class="card">
-                <h3>Search Businesses</h3>
-                <p>Filter through local SME listings by industry, location, or available equipment.</p>
-                <div style="background: var(--color-background); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--color-border); color: var(--color-text-muted);">
-                    [ Mohammed's Directory & Search UI component will mount here ]
+                <div class="filter-bar">
+                    <input type="text" class="search-input" placeholder="🔍 Search businesses...">
+                    <select class="filter-select">
+                        <option>Industry</option>
+                        <option>Bakery</option>
+                        <option>Café</option>
+                        <option>Catering</option>
+                    </select>
+                    <select class="filter-select">
+                        <option>Location</option>
+                        <option>London</option>
+                        <option>Uxbridge</option>
+                    </select>
+                    <button class="btn-reset">Reset</button>
+                </div>
+
+                <p class="results-count">12 businesses found</p>
+
+                <div class="business-list">
+                    <!-- Selected Card: Riverside Bakery -->
+                    <div class="business-item selected">
+                        <div class="business-item-left">
+                            <div class="icon-box">🧁</div>
+                            <div class="business-info">
+                                <h4>Riverside Bakery</h4>
+                                <p>Bakery &bull; London (2.4 km)</p>
+                            </div>
+                        </div>
+                        <span class="chevron">&rsaquo;</span>
+                    </div>
+
+                    <!-- Card 2: Maple Café -->
+                    <div class="business-item">
+                        <div class="business-item-left">
+                            <div class="icon-box">☕</div>
+                            <div class="business-info">
+                                <h4>Maple Café</h4>
+                                <p>Café &bull; London (3.1 km)</p>
+                            </div>
+                        </div>
+                        <span class="chevron">&rsaquo;</span>
+                    </div>
+
+                    <!-- Card 3: The Kitchen Hub -->
+                    <div class="business-item">
+                        <div class="business-item-left">
+                            <div class="icon-box">👨‍🍳</div>
+                            <div class="business-info">
+                                <h4>The Kitchen Hub</h4>
+                                <p>Shared Kitchen &bull; London (4.0 km)</p>
+                            </div>
+                        </div>
+                        <span class="chevron">&rsaquo;</span>
+                    </div>
+
+                    <!-- Card 4: Fresh Bites Catering -->
+                    <div class="business-item">
+                        <div class="business-item-left">
+                            <div class="icon-box">🍴</div>
+                            <div class="business-info">
+                                <h4>Fresh Bites Catering</h4>
+                                <p>Catering &bull; London (5.2 km)</p>
+                            </div>
+                        </div>
+                        <span class="chevron">&rsaquo;</span>
+                    </div>
                 </div>
             </section>
-        </main>
+
+            <!-- Right Column: Selected Business Details -->
+            <aside class="panel-card">
+                <div class="detail-header">
+                    <div class="icon-box-lg">🧁</div>
+                    <div>
+                        <h2>Riverside Bakery</h2>
+                        <p>Bakery &bull; London (2.4 km)</p>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h3>About</h3>
+                    <p>Artisan bakery offering baked goods and catering services. We have spare oven capacity for larger orders.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h3>Resources Available</h3>
+                    <div class="resource-tags">
+                        <span class="resource-tag">♨️ Oven Space</span>
+                        <span class="resource-tag">🍳 Kitchen Facilities</span>
+                    </div>
+                </div>
+
+                <div class="meta-rows">
+                    <div class="meta-row">
+                        <span class="meta-label">📍 Location</span>
+                        <span class="meta-value">London (2.4 km)</span>
+                    </div>
+                    <div class="meta-row">
+                        <span class="meta-label">🏢 Industry</span>
+                        <span class="meta-value">Bakery</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn-primary">🤝 Request Partnership</button>
+                    <button class="btn-secondary">🔖 Save</button>
+                </div>
+            </aside>
+
+        </div>
     </div>
 
 </body>
