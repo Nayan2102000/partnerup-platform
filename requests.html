@@ -9,19 +9,21 @@
 <body>
 
     <div class="app-container">
-        <!-- Sidebar Navigation -->
         <aside class="sidebar">
             <div>
                 <div class="brand">
                     <span class="brand-icon">🤝</span>
-                    <h2 class="brand-title">Partner<span>Up</span></h2>
+                    <h2 class="brand-title">Partner Up</h2>
                 </div>
                 
                 <nav class="nav-links">
                     <a href="index.html" class="nav-link">🏠 Home</a>
                     <a href="directory.html" class="nav-link">🔍 Directory</a>
                     <a href="business.html" class="nav-link">🏢 My Business</a>
-                    <a href="requests.html" class="nav-link active">✉️ Requests</a>
+                    <a href="requests.html" class="nav-link active">
+                        <span>✉️ Requests</span>
+                        <span id="requestsCountBadge" class="nav-badge">0</span>
+                    </a>
                 </nav>
             </div>
 
@@ -30,20 +32,28 @@
             </nav>
         </aside>
 
-        <!-- Main Content Area -->
         <main class="main-content">
             <header class="page-header">
                 <h1>Partnership Requests</h1>
-                <p>Review incoming collaboration offers and track your active partnerships.</p>
+                <p>See who sent a partnership request and update whether it is Waiting, Approved, or Denied.</p>
             </header>
 
             <section class="card">
-                <h3>Incoming Requests</h3>
-                <p>You have no pending partnership requests at the moment. Check the directory to start connecting!</p>
-                <button class="btn-primary" onclick="window.location.href='directory.html'">Browse Directory</button>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px;">
+                    <h3>All Partnership Requests</h3>
+                    <select id="statusFilter" class="filter-select">
+                        <option value="All">All Statuses</option>
+                        <option value="Waiting">Waiting</option>
+                        <option value="Approved">Approved</option>
+                        <option value="Denied">Denied</option>
+                    </select>
+                </div>
+
+                <div id="requestsList"></div>
             </section>
         </main>
     </div>
 
+    <script src="app.js"></script>
 </body>
 </html>

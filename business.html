@@ -9,19 +9,21 @@
 <body>
 
     <div class="app-container">
-        <!-- Sidebar Navigation -->
         <aside class="sidebar">
             <div>
                 <div class="brand">
                     <span class="brand-icon">🤝</span>
-                    <h2 class="brand-title">Partner<span>Up</span></h2>
+                    <h2 class="brand-title">Partner Up</h2>
                 </div>
                 
                 <nav class="nav-links">
                     <a href="index.html" class="nav-link">🏠 Home</a>
                     <a href="directory.html" class="nav-link">🔍 Directory</a>
                     <a href="business.html" class="nav-link active">🏢 My Business</a>
-                    <a href="requests.html" class="nav-link">✉️ Requests</a>
+                    <a href="requests.html" class="nav-link">
+                        <span>✉️ Requests</span>
+                        <span id="requestsCountBadge" class="nav-badge">0</span>
+                    </a>
                 </nav>
             </div>
 
@@ -30,20 +32,27 @@
             </nav>
         </aside>
 
-        <!-- Main Content Area -->
         <main class="main-content">
             <header class="page-header">
-                <h1>My Business Profile</h1>
-                <p>Manage your company details, available resources, and partnership offerings.</p>
+                <h1>My Business</h1>
+                <p>Manage business details, see who sent partnership requests, and track Waiting, Approved, or Denied statuses.</p>
             </header>
 
+            <section class="card" style="margin-bottom: 24px;">
+                <h3>Business Overview</h3>
+                <p>Artisan Bakery &bull; London &bull; Spare oven capacity and kitchen space available for local B2B partnerships.</p>
+                <div id="businessStatusSummary" class="status-summary-row"></div>
+                <button class="btn-primary" onclick="window.location.href='directory.html'">Find Partners in Directory</button>
+            </section>
+
             <section class="card">
-                <h3>Business Details & Resources</h3>
-                <p>Configure your company information, location, and spare capacity for B2B collaboration.</p>
-                <button class="btn-primary">Edit Profile</button>
+                <h3>Partnership Requests & Sender Status</h3>
+                <p style="margin-bottom: 16px;">Shows who sent each request, to which business, and its current status (Waiting, Approved, or Denied).</p>
+                <div id="businessRequestsList"></div>
             </section>
         </main>
     </div>
 
+    <script src="app.js"></script>
 </body>
 </html>

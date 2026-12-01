@@ -9,19 +9,21 @@
 <body>
 
     <div class="app-container">
-        <!-- Sidebar Navigation -->
         <aside class="sidebar">
             <div>
                 <div class="brand">
                     <span class="brand-icon">🤝</span>
-                    <h2 class="brand-title">Partner<span>Up</span></h2>
+                    <h2 class="brand-title">Partner Up</h2>
                 </div>
                 
                 <nav class="nav-links">
                     <a href="index.html" class="nav-link active">🏠 Home</a>
                     <a href="directory.html" class="nav-link">🔍 Directory</a>
                     <a href="business.html" class="nav-link">🏢 My Business</a>
-                    <a href="requests.html" class="nav-link">✉️ Requests</a>
+                    <a href="requests.html" class="nav-link">
+                        <span>✉️ Requests</span>
+                        <span id="requestsCountBadge" class="nav-badge">0</span>
+                    </a>
                 </nav>
             </div>
 
@@ -30,7 +32,6 @@
             </nav>
         </aside>
 
-        <!-- Main Content Area -->
         <main class="main-content">
             <header class="page-header">
                 <h1>Welcome to PartnerUp</h1>
@@ -39,11 +40,12 @@
 
             <section class="card">
                 <h3>Get Started</h3>
-                <p>Explore the directory to find businesses with complementary equipment, space, or skills.</p>
+                <p>Explore the directory to find businesses with complementary equipment, space, or skills, and track request statuses.</p>
                 <button class="btn-primary" onclick="window.location.href='directory.html'">Explore Directory</button>
             </section>
         </main>
     </div>
 
+    <script src="app.js"></script>
 </body>
 </html>
